@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "latestVersionCode": 3,
   "latestVersionName": "1.",
   "apkUrl": "https://dridiahled443-design.github.io/forja-updates/forja-v1.1.apk",
@@ -9,3 +10,10 @@
 
 player passowrd
 k9#R2mP7vL4xQ8n
+=======
+  "latestVersionCode": 4,
+  "latestVersionName": "1.3",
+  "apkUrl": "https://dridiahled443-design.github.io/forja-updates/forja-v1.3.apk",
+  "updateNotes": "تحديث الإصدار 1.3"
+}
+>>>>>>> 578556f1c18b732f99f5a4d96634b4814816e3c7
